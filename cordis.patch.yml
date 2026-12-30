@@ -1,0 +1,6 @@
+# dsh-attention-center —— bundle patch
+# 宿主半边只占一行；浏览器半边由 package.json 的 dsh.client 段声明。
+- insert:
+    - id: attention-center
+      name: 'dsh-attention-center'
+      config: {}

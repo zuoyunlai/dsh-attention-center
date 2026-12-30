@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Attention center",
+    "description": "Aggregates scheduled reminders, session todos and unread sessions into one entry: one sidebar row shows the counts and opens straight to what needs attention.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
