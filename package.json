@@ -1,6 +1,6 @@
 {
   "name": "dsh-attention-center",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "注意力中心：把定时提醒、会话待办与未读会话聚合到一个入口。",
   "type": "module",
   "main": "./index.js",
@@ -71,8 +71,8 @@
     }
   },
   "scripts": {
-    "check": "node --check index.js && node --check client.js && node --test --test-isolation=none tests/*.test.mjs",
-    "test": "node --test --test-isolation=none tests/*.test.mjs"
+    "check": "node --check index.js && node --check client.js && node --test tests/smoke.test.mjs tests/dom.test.mjs",
+    "test": "node --test tests/smoke.test.mjs tests/dom.test.mjs"
   },
   "keywords": [
     "dsh",

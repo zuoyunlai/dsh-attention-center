@@ -121,7 +121,7 @@ dsh-attention-center/
 
 ```bash
 npm install     # devDependencies only: jsdom / react / react-dom
-npm test        # node --test --test-isolation=none tests/*.test.mjs
+npm test        # node --test tests/smoke.test.mjs tests/dom.test.mjs
 npm run check   # node --check on both entries + all tests
 ```
 

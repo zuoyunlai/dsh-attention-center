@@ -123,7 +123,7 @@ dsh-attention-center/
 
 ```bash
 npm install     # 仅测试用 devDependencies：jsdom / react / react-dom
-npm test        # node --test --test-isolation=none tests/*.test.mjs
+npm test        # node --test tests/smoke.test.mjs tests/dom.test.mjs
 npm run check   # 两个入口的 node --check + 全部单测
 ```
 
