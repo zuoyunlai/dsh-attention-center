@@ -20,6 +20,7 @@
     "./client": "./client.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./locale/*.json": "./locale/*.json",
+    "./screenshots.json": "./screenshots.json",
     "./icon": "./icon.svg",
     "./package.json": "./package.json"
   },
@@ -30,6 +31,8 @@
     "locale/*.json",
     "docs",
     "icon.svg",
+    "assets/*.png",
+    "screenshots.json",
     "README.md",
     "README.en.md"
   ],
