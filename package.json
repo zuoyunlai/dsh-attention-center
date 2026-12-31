@@ -1,6 +1,6 @@
 {
   "name": "dsh-attention-center",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "注意力中心：把定时提醒、会话待办与未读会话聚合到一个入口。",
   "type": "module",
   "main": "./index.js",
