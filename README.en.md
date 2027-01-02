@@ -38,6 +38,8 @@
 
 You can also install through the plugin manager's `install_bundle` with target `dsh-attention-center`.
 
+From the command line: `npm i dsh-attention-center` (or `npm i dsh-attention-center@0.1.2`). If npmjs.com is unreachable from your network, use the mirror: `npm i dsh-attention-center --registry=https://registry.npmmirror.com` — the package page is at https://npmmirror.com/package/dsh-attention-center .
+
 ### From a local checkout (development)
 
 Pick this directory in **Plugins → Add plugin**, or call `plugin_manager`'s `install_bundle` with the absolute path of this directory as `target`.

@@ -38,6 +38,8 @@ English README: [README.en.md](README.en.md)
 
 也可以通过插件管理器的 `install_bundle` 安装，目标为 `dsh-attention-center`。
 
+命令行安装：`npm i dsh-attention-center`（或 `npm i dsh-attention-center@0.1.2`）。若你的网络无法直连 npmjs.com，可临时切到淘宝镜像：`npm i dsh-attention-center --registry=https://registry.npmmirror.com`，包页面在 https://npmmirror.com/package/dsh-attention-center 。
+
 ### 本地目录安装（开发）
 
 在 DSH 的 **插件** 页「添加插件」中选择本目录；或使用 `plugin_manager` 的 `install_bundle`，`target` 传本目录绝对路径。本地链接安装时，Host 半边会从本模块、当前 profile 或明确声明了本插件的 profile 中解析 `@deepseek-ai/schemastery`。
